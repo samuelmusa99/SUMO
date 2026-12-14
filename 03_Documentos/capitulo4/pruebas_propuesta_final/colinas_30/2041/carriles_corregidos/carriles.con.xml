@@ -1,0 +1,5 @@
+<connections>
+    <delete from="semaforo_caminoreal_costanera" to="av_proyeccion_entrada" fromLane="0" toLane="1"/>
+    <connection from="semaforo_caminoreal_costanera" to="av_proyeccion_entrada" fromLane="1" toLane="1" keepClear="false"/>
+    <connection from="592256719#7" to="semaforo_caminoreal_costanera" fromLane="0" toLane="0"/>
+</connections>
