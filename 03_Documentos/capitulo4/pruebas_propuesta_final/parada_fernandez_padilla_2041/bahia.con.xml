@@ -1,0 +1,4 @@
+<connections>
+    <connection from="592256719#6" to="bahia_fernandez_padilla" fromLane="0" toLane="0"/>
+    <connection from="bahia_fernandez_padilla" to="curva_caminoreal" fromLane="0" toLane="0"/>
+</connections>

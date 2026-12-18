@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Propuesta final 2026: Perrokero con distribuidor y semaforo a nivel, Camino Real 82 s, carriles auxiliares de Bissau y bahia de Puerto Guaica. -->
+<!-- Propuesta final 2026: Perrokero con distribuidor y semaforo a nivel, Camino Real 82 s, carriles auxiliares de Bissau y bahias de Puerto Guaica y Fernandez Padilla. -->
 <sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
     <input>
-        <net-file value="propuesta_final/costanera.net.xml"/>
-        <route-files value="propuesta_final/costanera.rou.xml,propuesta_final/demanda_perozo_2026.rou.xml"/>
-        <additional-files value="mapa_fondo.poly.xml,medidores.add.xml,vista.xml,propuesta_final/paradas.add.xml,propuesta_final/detectores_intersecciones.add.xml,distribuidor.add.xml"/>
+        <net-file value="propuesta_final/costanera_fernandez_padilla_2026.net.xml"/>
+        <route-files value="propuesta_final/transporte_fernandez_padilla_2026.rou.xml,propuesta_final/demanda_ajustada_2026.rou.xml"/>
+        <additional-files value="mapa_fondo.poly.xml,medidores.add.xml,vista.xml,propuesta_final/paradas_fernandez_padilla_2026.add.xml,propuesta_final/detectores_intersecciones.add.xml,distribuidor.add.xml"/>
     </input>
 
     <gui_only>

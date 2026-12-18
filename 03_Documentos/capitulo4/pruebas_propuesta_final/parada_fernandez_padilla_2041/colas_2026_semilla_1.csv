@@ -1,0 +1,12 @@
+﻿escenario,tramo,muestras,cola_media_m,cola_maxima_m
+control,costanera,720,30.39373611111111,72.06
+control,lech_previo,720,1.472625,13.09
+control,lech_junto_bahia,720,10.229027777777778,79.02
+control,curva,720,2.8682916666666665,57.61
+control,ejercito,720,1.235138888888889,83.62
+fernandez_padilla,costanera,720,31.294305555555557,72.03
+fernandez_padilla,lech_previo,720,1.5481666666666667,20.5
+fernandez_padilla,lech_junto_bahia,720,12.252472222222222,79.51
+fernandez_padilla,curva,720,1.9695972222222222,66.61
+fernandez_padilla,ejercito,720,0,0
+fernandez_padilla,bahia,720,4.919777777777778,57.18

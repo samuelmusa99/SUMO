@@ -1,0 +1,13 @@
+﻿escenario,tramo_elevado,carril_inferior,diferencia_entre_ejes_m
+actual,puente_hacia_norte,:interseccion_avrio_FA_7_0,6.0
+actual,puente_hacia_norte,:interseccion_avrio_FA_7_1,6.0
+actual,puente_hacia_sur,:interseccion_avrio_FA_7_0,6.0
+actual,puente_hacia_sur,:interseccion_avrio_FA_7_1,6.0
+rampas_alargadas,puente_hacia_norte,:interseccion_avrio_FA_7_0,6.0
+rampas_alargadas,puente_hacia_norte,:interseccion_avrio_FA_7_1,6.0
+rampas_alargadas,puente_hacia_sur,:interseccion_avrio_FA_7_0,6.0
+rampas_alargadas,puente_hacia_sur,:interseccion_avrio_FA_7_1,6.0
+tablero_hacia_sur,puente_hacia_norte,:interseccion_avrio_FA_7_0,6.0
+tablero_hacia_sur,puente_hacia_norte,:interseccion_avrio_FA_7_1,6.0
+tablero_hacia_sur,puente_hacia_sur,:interseccion_avrio_FA_7_0,6.0
+tablero_hacia_sur,puente_hacia_sur,:interseccion_avrio_FA_7_1,6.0

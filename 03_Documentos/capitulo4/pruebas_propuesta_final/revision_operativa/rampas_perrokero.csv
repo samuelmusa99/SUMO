@@ -1,0 +1,5 @@
+﻿tramo,pendiente_actual_pct,distancia_inclinada_m,nodo_extremo,distancia_proyectada_tablero_nodo_m,exceso_sobre_nodo_al_10pct_m,exceso_sobre_nodo_al_8pct_m
+puente_bajada_hacia_norte,15.0,40.01,perozo_bajada_norte,47.97,12.03,27.03
+puente_bajada_hacia_sur,15.0,40.0,perozo_bajada_sur,47.86,12.14,27.14
+puente_subida_hacia_norte,15.0,40.0,11353318191,65.36,-5.36,9.64
+puente_subida_hacia_sur,15.0,40.0,perozo_rampa_norte,48.0,12.0,27.0
